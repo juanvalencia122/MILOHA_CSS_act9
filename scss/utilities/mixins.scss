@@ -1,0 +1,21 @@
+@mixin responsive {
+    @media (min-width: 1024px) {
+        @content;
+    }
+}
+
+@mixin contenedor {
+    max-width: $ancho-maximo;
+    margin: 0 auto;
+    padding: $espaciado;
+}
+@use "variables" as *;
+
+@mixin efecto-hover($movimiento, $duracion) {
+    transition: transform $duracion ease, box-shadow $duracion ease;
+
+    &:hover {
+        transform: translateY($movimiento);
+        box-shadow: 0 5px 15px rgba(48, 32, 25, 0.15);
+    }
+}

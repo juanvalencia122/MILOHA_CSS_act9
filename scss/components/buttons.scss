@@ -1,0 +1,21 @@
+button {
+    background-color: $color-primario;
+    color: $color-blanco;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+        background-color: $color-acento;
+    }
+
+    &:focus {
+        outline: 2px solid $color-acento;
+    }
+
+    &:active {
+        transform: scale(0.98);
+    }
+}

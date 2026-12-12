@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: $color-secundario;
+    color: $color-primario;
+    font-family: $fuente-principal;
+}
+
+main {
+    max-width: $ancho-maximo;
+    margin: 30px auto;
+    padding: $espaciado;
+}
+
+article {
+    background-color: $color-blanco;
+    padding: 25px;
+    border-radius: $radio-borde;
+}
+
+section {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: $radio-borde;
+}

@@ -1,0 +1,279 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILOS GENERALES */
+body {
+    background-color: #E8D5BD;
+    color: #302019;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #302019;
+    color: #E8D5BD;
+    padding: 25px;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 10px;
+}
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+li {
+    margin: 5px;
+}
+
+nav a {
+    color: #E8D5BD;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #B87945;
+}
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+article {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 26px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+figure {
+    width: 100%;
+    padding: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.logo-instagram {
+    width: 45px;
+}
+.grid-inicio {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "texto"
+        "imagen";
+    gap: 20px;
+    padding: 20px;
+}
+
+.area-texto {
+    grid-area: texto;
+    padding: 20px;
+}
+
+.area-imagen {
+    grid-area: imagen;
+    padding: 20px;
+}
+form {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #B87945;
+    border-radius: 6px;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+button {
+    background-color: #302019;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #B87945;
+}
+.mapa {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    border: none;
+    border-radius: 12px;
+}
+
+footer {
+    background-color: #302019;
+    color: #E8D5BD;
+    text-align: center;
+    padding: 25px;
+}
+.navbar-miloha {
+    background-color: #302019;
+}
+
+.navbar-miloha .navbar-brand {
+    color: #E8D5BD;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar-miloha .nav-link {
+    color: #E8D5BD;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar-miloha .nav-link:hover {
+    color: #B87945;
+}
+
+.navbar-miloha .nav-link:focus {
+    color: #B87945;
+}
+
+.navbar-miloha .nav-link:active {
+    color: #FFFFFF;
+}
+
+.navbar-miloha .navbar-brand:hover {
+    color: #B87945;
+}
+
+.navbar-miloha .navbar-toggler {
+    border-color: #E8D5BD;
+}
+
+.navbar-miloha .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+@media (min-width: 1024px) {
+
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    section {
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .grid-presentacion {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "texto imagen";
+        align-items: center;
+        gap: 30px;
+    }
+
+    .mapa {
+        height: 400px;
+        @media
+         (max-width: 700px) {
+    #carouselMiloha img {
+        height: 250px;
+    }
+}
+    }
+}
+#carouselMiloha {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+#carouselMiloha img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+a, button, .carousel-item {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:focus {
+    outline: 2px solid #B87945;
+    outline-offset: 3px;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+

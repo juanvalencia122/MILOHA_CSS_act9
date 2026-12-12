@@ -1,0 +1,19 @@
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid $color-acento;
+    border-radius: 6px;
+    font-family: $fuente-principal;
+
+    &:focus {
+        outline: 2px solid $color-acento;
+    }
+}
